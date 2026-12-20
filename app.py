@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 # 1. CAU HINH TRANG WEB
 st.set_page_config(
     page_title="Quan ly diem sinh vien",
-    page_icon="🧸ྀ",
+    page_icon="🧸",
     layout="wide")
 st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 st.write("Ứng dụng quản lý điểm và xếp loại sinh viên.")
