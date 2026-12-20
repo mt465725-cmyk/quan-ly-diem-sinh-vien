@@ -26,13 +26,13 @@ df["Tong_ket"] = (
 # 4. XEP LOAI
 def xep_loai(diem):
     if diem >= 8.5:
-        return "Gioi"
+        return "Giỏi"
     elif diem >= 7:
-        return "Kha"
+        return "Khá"
     elif diem >= 5:
-        return "Trung binh"
+        return "Trung bình"
     else:
-        return "Yeu"
+        return "Yếu"
 df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
 # 5. HIEN THI BANG DIEM
 st.subheader("1. Bảng điểm sinh viên")
@@ -74,12 +74,12 @@ st.write("Xếp loại:", sv["Xep_loai"])
 st.subheader("4. Biểu đồ điểm tổng kết")
 fig, ax = plt.subplots(figsize=(10, 5))
 ax.barh(df["Ho_ten"], df["Tong_ket"])
-ax.set_title("DIEM TONG KET CUA 10 SINH VIEN")
-ax.set_xlabel("Diem tong ket")
-ax.set_ylabel("Ho ten sinh vien")
+ax.set_title("TỔNG ĐIỂM KẾT QUẢ CỦA 10 SINH VIÊN")
+ax.set_xlabel("Điểm tổng kết")
+ax.set_ylabel("Họ tên sinh viên")
 ax.set_xlim(0, 10)
 st.pyplot(fig)
-# 9. THONG TIN NGUOI TAO
+# 9. THÔNG TIN NGƯỜI TẠO
 st.divider()
-st.caption("Người tạo ứng dụng: [Trương Minh Hoàng]")
-st.caption("MSSV: [051208009070]")
+st.caption("Người tạo ứng dụng: Trương Minh Hoàng")
+st.caption("MSSV: 051208009070")
